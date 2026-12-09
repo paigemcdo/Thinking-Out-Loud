@@ -12,6 +12,11 @@ to change the local port.
 The webcam app still downloads face-api.js and its pretrained models from
 jsDelivr, so an internet connection is currently needed to start facial
 expression detection. Video processing runs in the browser on this device.
-Sit still in steady, diffuse lighting for at least 12–16 seconds. Values are
-experimental and may be wrong. No medical or psychological inference. Export
-CSV saves readings for the current session.
+The first pulse estimate needs about 12 seconds of a visible face in steady,
+diffuse lighting. The app checks brightness and stability in the face regions
+and pauses pulse sampling when they are too dark or changing, with a message
+suggesting what to adjust. Small head movements no longer restart sampling.
+After a brief face-detection gap, the last estimate stays visible while the
+signal is reacquired; gaps longer than 6 seconds restart calibration. Values
+are experimental and may be wrong. No medical or psychological inference.
+Export CSV saves readings for the current session.

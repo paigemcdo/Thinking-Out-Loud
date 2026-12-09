@@ -31,7 +31,7 @@ From the project directory:
 python3 run_biofeedback.py
 ```
 
-The webcam app opens at `http://127.0.0.1:5000`. Allow camera access and select **Start camera**. The first pulse estimate needs approximately 12–16 seconds of a visible face under steady, diffuse lighting.
+The webcam app opens at `http://127.0.0.1:5000`. Allow camera access and select **Start camera**. The first pulse estimate needs approximately 12 seconds of a visible face under steady, diffuse lighting. The app checks brightness and stability in the face regions and pauses pulse sampling when they are too dark or changing, with a message suggesting what to adjust. Small head movements no longer restart sampling. After a brief face-detection gap, the last estimate remains visible while the signal is reacquired; gaps longer than 6 seconds restart calibration.
 
 To run only the synthesizer and webcam app:
 
